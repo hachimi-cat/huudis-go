@@ -32,10 +32,9 @@ func (r *IamResource) ListUsers(ctx context.Context, p ListUsersParams, auth Req
 
 // CreateUserInput is the payload for POST /iam/users.
 type CreateUserInput struct {
-	Email    string `json:"email"`
-	Name     string `json:"name,omitempty"`
-	Password string `json:"password,omitempty"`
-	Role     string `json:"role,omitempty"`
+	Email string `json:"email"`
+	Name  string `json:"name,omitempty"`
+	Role  string `json:"role,omitempty"`
 }
 
 func (r *IamResource) CreateUser(ctx context.Context, in CreateUserInput, auth RequestAuth) (*IamUser, error) {
